@@ -1,0 +1,13 @@
+# TestNG generated reports
+test-output/
+
+# Maven generated files
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Compiled Java files
+*.class
