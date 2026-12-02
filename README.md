@@ -1,2 +1,2 @@
 # Selenium-Extra-Practice
-1.Selenium Grid - Chrome, Firefox
+1.Selenium Grid + TestNG - Chrome, Firefox(Parallel Testing)
